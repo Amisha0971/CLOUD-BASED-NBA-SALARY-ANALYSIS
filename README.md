@@ -53,7 +53,7 @@ I built this project to understand how a cloud analytics workflow works on Googl
 
 ## 📊 Dashboard
 
-![NBA Dashboard]()
+![NBA Dashboard](https://github.com/Amisha0971/CLOUD-BASED-NBA-SALARY-ANALYSIS/blob/main/Screenshot%202026-12-02%20151028.png)
 
 The dashboard includes:
 
