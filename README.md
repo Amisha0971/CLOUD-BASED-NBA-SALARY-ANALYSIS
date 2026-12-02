@@ -47,7 +47,7 @@ I built this project to understand how a cloud analytics workflow works on Googl
 3. Wrote SQL queries to explore the data and filter out rows with missing player names
 4. Created a BigQuery view from the query
 5. Connected the view to Looker Studio as a data source
-6. Built a dashboard → [View Dashboard PDF](NBA_ANALYSIS_DASHBOARD.pdf)
+6. Built a dashboard → [View Dashboard PDF](NBA_ANALYSIS_DASHBOARD(1).pdf)
 
 ---
 
