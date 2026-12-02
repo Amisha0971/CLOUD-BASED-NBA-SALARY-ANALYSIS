@@ -87,10 +87,10 @@ Figures are read from the dashboard and are based on the dataset provided, so th
 
 | File | Description |
 |------|-------------|
-| nba.csv | Raw NBA salary dataset |
-| NBA_ANALYSIS_DASHBOARD.pdf | Looker Studio dashboard (PDF) |
-| images/nba_dashboard.png | Dashboard screenshot |
-| NBA_Salary_Analysis_Documentation.docx | Step-by-step project documentation |
+| [nba.csv](./nba.csv) | Raw NBA salary dataset |
+| [NBA_ANALYSIS_DASHBOARD(1).pdf](NBA_ANALYSIS_DASHBOARD%20(1).pdf)| Looker Studio dashboard (PDF) |
+| [NBA Dashboard](https://github.com/Amisha0971/CLOUD-BASED-NBA-SALARY-ANALYSIS/blob/main/Screenshot%202026-12-02%20151028.png |  Dashboard screenshot |
+| [NBA_Salary_Analysis_Documentation.docx](./NBA_Salary_Analysis_Documentation.docx) | Step-by-step project documentation |
 
 ---
 
